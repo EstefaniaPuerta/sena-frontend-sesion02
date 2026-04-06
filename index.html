@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Restaurante monito</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/contactos">Contactos</a></li>
+                <li><a href="/sedes">Sedes</a></li>
+                <li><a href="/menu">Menú</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Recomendados</h2>
+
+            <article>
+                <h3>Postres</h3>
+                <p>Parte imporatante del menú son sus deliciosos postres, con una gran variedad en sabores y presentaciones.</p>
+                <figure>
+                    <img src="/img/0_OQ0lNT93OJ5RwChm.jpg" alt="Menú de variados postres">
+
+                </figure>
+            </article>
+        </section>
+        <aside>
+            <h3>Productos relacionados</h3>
+                <a href="/pasta">Pasta</a></li>
+                <br />
+                <a href="/salsa">Salsas</a></li>
+                <br />
+                <a href="/Mariscos">Mariscos</a></li>
+            
+        </aside>
+    </main>
+    <br /s>
+    <h3>Tabla de inventario</h3>
+    <table>
+        <caption>Inventario</caption>
+        <thead>
+            <tr>
+                <th scope="col">Nombre</th>
+                <th scope="col">Cantidad</th>
+                <th scope="col">Proveedor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Frutas</td>
+                <td>50</td>
+                <td>Supermercado tomatico</td>
+            </tr>
+            <tr>
+                <td>Helado</td>
+                <td>25</td>
+                <td>Heladeria esponjita</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Cantidad inventario</th>
+                <td>75</td>
+            </tr>
+        </tfoot>
+    </table>
+    <br>
+    <form action="/enviar" method="post">
+        <ul>
+            <li><label for="nombre">Nombre completo:</label></li>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <li><label for="correo">Correo electrónico:</label></li>
+            <input type="email" id="correo" name="correo" required> <br>
+            <label for="info">Verifica informacion</label>
+            <br>
+            <br>    
+            <button>Enviar datos</button>
+        </ul>
+    </form>
+    <footer>
+        <p>&copy;Restaurante monito 2026</p>
+    </footer>
+</body>
+</html>
